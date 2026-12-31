@@ -80,7 +80,6 @@ class UpdateFailed(Exception):
 
 config_entries.ConfigEntry = type("ConfigEntry", (), {})
 config_entries.ConfigFlow = ConfigFlow
-config_entries.CONN_CLASS_CLOUD_POLL = "cloud_poll"
 core.Event = type("Event", (), {})
 core.HomeAssistant = type("HomeAssistant", (), {})
 debounce.Debouncer = lambda *args, **kwargs: None

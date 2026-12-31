@@ -14,7 +14,6 @@ class NominatimFlowHandler(config_entries.ConfigFlow, domain=DOMAIN):  # type: i
     """Config flow for nominatim."""
 
     VERSION = 3
-    CONNECTION_CLASS = config_entries.CONN_CLASS_CLOUD_POLL
 
     def __init__(self):
         """Initialize."""
